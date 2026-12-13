@@ -26,3 +26,16 @@ This project analyses unemployment trends in India using Python.
 
 ## Conclusion
 This project explores unemployment patterns across different regions of India.
+## Project Visualizations
+
+### 1. Average Unemployment Rate by Region
+![Region Unemployment](outputs/region_unemployment.png)
+
+### 2. Unemployment Rate Over Time
+![Unemployment Over Time](outputs/unemployment_over_time.png)
+
+### 3. Rural vs Urban Unemployment
+![Rural vs Urban](outputs/rural_vs_urban.png)
+
+### 4. Unemployment Before and During COVID-19
+![COVID Comparison](outputs/covid_comparison.png)
